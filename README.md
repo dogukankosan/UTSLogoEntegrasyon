@@ -1,6 +1,7 @@
 # 📦 UTSLogoEntegrasyon
 
-<img width="441" height="397" alt="UTS" src="https://github.com/user-attachments/assets/e0d4ec02-f626-4662-96aa-195fabd6d427" />
+<img width="1586" height="570" alt="uts" src="https://github.com/user-attachments/assets/9fa8b1cc-b6b2-40d3-827e-2234ecd558cb" />
+
 
 ![License](https://img.shields.io/github/license/dogukankosan/UTSLogoEntegrasyon)
 ![Stars](https://img.shields.io/github/stars/dogukankosan/UTSLogoEntegrasyon)
